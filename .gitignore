@@ -1,0 +1,4 @@
+cron.log
+*.log
+*.tar.gz
+!examples/access.log
