@@ -7,7 +7,7 @@ if [ $# -ne 1 ]; then
     exit 1
 fi
 url="$1"
-code=$(curl "$url" -s -w "%{http_code}" -o /dev/null --max-time 5)
+code=$(curl "$url" -s -w "%{http_code}" -o /dev/null --max-time 3)
 if [ "$code" != "200" ]; then
     echo "$(date '+%F %T') FAIL $url $code" | tee -a "$log_file"
     exit 1
