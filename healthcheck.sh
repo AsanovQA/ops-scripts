@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-log_file="$HOME/ops-scripts/healthcheck.log"
+log_file="${LOG_FILE:-$HOME/ops-scripts/healthcheck.log}"
 
 if [ $# -ne 1 ]; then
     echo "Usage: $0 <url>"
