@@ -25,6 +25,6 @@ archive="${dest}/${name}_${tmstmp}.tar.gz"
 dir="$(dirname "$src")"
 tar -czf "$archive" -C "$dir" "$name"
 find "$dest" -name "*.tar.gz" -mtime +7 -type f -delete
-echo "Backup created: $archive" 
+echo "Backup created:: $archive" 
 exit 0
 
